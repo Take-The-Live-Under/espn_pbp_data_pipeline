@@ -1,0 +1,18 @@
+# ESPN Play by Play Data Fetcher Dependencies
+# Install: pip install -r requirements.txt
+
+# HTTP client with connection pooling and retries
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Data processing
+pandas>=2.0.0
+
+# Parquet file format (recommended for data lakes)
+pyarrow>=14.0.0
+
+# Alternative: fastparquet (lighter weight)
+# fastparquet>=2023.10.0
+
+# Environment variable management (optional)
+python-dotenv>=1.0.0
